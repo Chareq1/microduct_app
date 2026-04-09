@@ -1,0 +1,314 @@
+{
+  "surface_rules": {
+    "Ziemia": {
+      "min_depth_m": 1.0,
+      "microduct_material": "HDPE",
+      "microduct_type": "Standardowa",
+      "installation_method": "Wykop otwarty",
+      "required_elements": [
+        "Rura osłonowa HDPE",
+        "Taśma ostrzegawcza",
+        "Podsypka piaskowa"
+      ]
+    },
+    "Trawa": {
+      "min_depth_m": 1.0,
+      "microduct_material": "HDPE",
+      "microduct_type": "Wślizgowa",
+      "installation_method": "Wykop otwarty",
+      "required_elements": [
+        "Rura osłonowa HDPE",
+        "Taśma ostrzegawcza"
+      ]
+    },
+    "Kostka brukowa": {
+      "min_depth_m": 0.8,
+      "microduct_material": "HDPE wzmocnione",
+      "microduct_type": "Wzmocniona",
+      "installation_method": "Przecisk / przewiert",
+      "required_elements": [
+        "Rura osłonowa HDPE",
+        "Peszel ochronny",
+        "Taśma ostrzegawcza"
+      ]
+    },
+    "Asfalt": {
+      "min_depth_m": 0.8,
+      "microduct_material": "HDPE wzmocnione",
+      "microduct_type": "Wzmocniona",
+      "installation_method": "Przewiert sterowany",
+      "required_elements": [
+        "Rura osłonowa HDPE",
+        "Rura przepustowa",
+        "Taśma ostrzegawcza"
+      ]
+    },
+    "Beton": {
+      "min_depth_m": 1.0,
+      "microduct_material": "HDPE wzmocnione",
+      "microduct_type": "Wzmocniona",
+      "installation_method": "Przewiert / przecisk",
+      "required_elements": [
+        "Rura osłonowa HDPE",
+        "Rura stalowa osłonowa",
+        "Taśma ostrzegawcza"
+      ]
+    },
+    "Pobocze drogi": {
+      "min_depth_m": 0.8,
+      "microduct_material": "HDPE wzmocnione",
+      "microduct_type": "Wzmocniona",
+      "installation_method": "Przewiert sterowany",
+      "required_elements": [
+        "Rura osłonowa HDPE",
+        "Taśma ostrzegawcza",
+        "Rura przepustowa"
+      ]
+    },
+    "Rów / ciek wodny": {
+      "min_depth_m": 1.0,
+      "microduct_material": "HDPE wzmocnione",
+      "microduct_type": "Uszczelniona",
+      "installation_method": "Przewiert lub rura osłonowa",
+      "required_elements": [
+        "Rura osłonowa HDPE",
+        "Uszczelnienie końców",
+        "Taśma ostrzegawcza"
+      ]
+    },
+    "Budynek": {
+      "min_depth_m": 0.0,
+      "microduct_material": "LSZH",
+      "microduct_type": "Bezhalogenowa",
+      "installation_method": "Montaż natynkowy / w korycie",
+      "required_elements": [
+        "Uchwyty",
+        "Koryto kablowe",
+        "Uszczelnienie przejścia"
+      ]
+    },
+    "Inne": {
+      "min_depth_m": 0.8,
+      "microduct_material": "HDPE",
+      "microduct_type": "Standardowa",
+      "installation_method": "Dobór indywidualny",
+      "required_elements": [
+        "Rura osłonowa HDPE"
+      ]
+    }
+  },
+  "environment_rules": {
+    "Wkopany": {
+      "default_material": "HDPE",
+      "default_type": "Standardowa"
+    },
+    "Kanał kablowy": {
+      "default_material": "HDPE",
+      "default_type": "Wślizgowa"
+    },
+    "Naziemnie": {
+      "default_material": "HDPE UV",
+      "default_type": "UV odporna"
+    },
+    "Budynek": {
+      "default_material": "LSZH",
+      "default_type": "Bezhalogenowa"
+    }
+  },
+  "cable_count_rules": {
+    "1": {
+      "bundle": "1x14/10"
+    },
+    "2-4": {
+      "bundle": "4x14/10"
+    },
+    "5-7": {
+      "bundle": "7x14/10"
+    },
+    "8-12": {
+      "bundle": "12x14/10"
+    },
+    "13-24": {
+      "bundle": "24x14/10"
+    },
+    "25+": {
+      "bundle": "Wiele pakietów lub kanalizacja wtórna"
+    }
+  },
+  "cable_diameter_rules": {
+    "0-4": {
+      "recommended_microduct": "7/5"
+    },
+    "4-7": {
+      "recommended_microduct": "10/8"
+    },
+    "7-10": {
+      "recommended_microduct": "12/10"
+    },
+    "10-14": {
+      "recommended_microduct": "14/10"
+    },
+    "14-18": {
+      "recommended_microduct": "16/12"
+    },
+    "18+": {
+      "recommended_microduct": "20/16"
+    }
+  },
+  "bend_rules": {
+    "0-2": {
+      "microduct_type": "Standardowa",
+      "extra_elements": []
+    },
+    "3-5": {
+      "microduct_type": "Wślizgowa",
+      "extra_elements": [
+        "Kolana",
+        "Prowadnice łuków"
+      ]
+    },
+    "6+": {
+      "microduct_type": "Wślizgowa o obniżonym tarciu",
+      "extra_elements": [
+        "Kolana",
+        "Prowadnice łuków",
+        "Studnia pośrednia"
+      ]
+    }
+  },
+  "length_rules": {
+    "0-100": {
+      "method": "Przeciąganie"
+    },
+    "101-1000": {
+      "method": "Wdmuchiwanie"
+    },
+    "1001+": {
+      "method": "Wdmuchiwanie sekcyjne",
+      "extra_elements": [
+        "Studnia pośrednia co 500-1000 m"
+      ]
+    }
+  },
+  "existing_installation_rules": {
+    "0-50": {
+      "action": "Można wykorzystać istniejącą kanalizację"
+    },
+    "51-70": {
+      "action": "Możliwy montaż, wymagane sprawdzenie średnicy i zapełnienia"
+    },
+    "71-100": {
+      "action": "Brak miejsca - wymagana nowa kanalizacja lub większa rura"
+    }
+  },
+  "duct_fill_rules": {
+    "max_fill_percent": 70,
+    "warning": "Suma średnic mikrorurek nie może przekroczyć 70% średnicy rury osłonowej"
+  },
+  "connection_rules": {
+    "Brak": {
+      "elements": []
+    },
+    "Mikrokabel-kabel": {
+      "elements": [
+        "Łącznik mikrokabel-kabel",
+        "Mufa osłonowa",
+        "Uszczelnienie końca"
+      ]
+    },
+    "Mikrorurka-mikrorurka": {
+      "elements": [
+        "Złączka prosta mikrorurek",
+        "Uszczelka"
+      ]
+    },
+    "Mikrorurka-kabel": {
+      "elements": [
+        "Uszczelnienie końca mikrorurki",
+        "Przejście kablowe"
+      ]
+    },
+    "Mikrorurka-rura osłonowa": {
+      "elements": [
+        "Adapter mikrorurka-rura",
+        "Uszczelka końcowa"
+      ]
+    },
+    "Rura osłonowa-rura osłonowa": {
+      "elements": [
+        "Mufa rury osłonowej",
+        "Uszczelka"
+      ]
+    },
+    "Mikrorurka-studnia": {
+      "elements": [
+        "Uchwyt mikrorurki",
+        "Uszczelnienie studni"
+      ]
+    },
+    "Mikrorurka-pakiet": {
+      "elements": [
+        "Opaska pakietu",
+        "Rozgałęźnik"
+      ]
+    },
+    "Mikrorurka-budynek": {
+      "elements": [
+        "Przepust ścienny",
+        "Uszczelnienie gazoszczelne",
+        "Rura grubościenna"
+      ]
+    },
+    "Mikrorurka-pusta": {
+      "elements": [
+        "Zaślepka końcowa",
+        "Uszczelnienie IP68"
+      ]
+    }
+  },
+  "building_entry_rules": {
+    "always": {
+      "required_elements": [
+        "Uszczelnienie gazoszczelne",
+        "Uszczelnienie po obu stronach ściany",
+        "Rura grubościenna przy wejściu do budynku"
+      ],
+      "max_distance_to_seal_m": 5
+    }
+  },
+  "atmospheric_rules": {
+    "uv": {
+      "Tak": {
+        "material": "HDPE UV",
+        "extra_elements": [
+          "Osłona UV"
+        ]
+      },
+      "Nie": {
+        "material": "HDPE"
+      }
+    },
+    "temperature": {
+      "Normalna": {
+        "range": "-20°C do +50°C"
+      },
+      "Ekstremalna": {
+        "range": "-30°C do +60°C",
+        "extra_elements": [
+          "Mikrorurka odporna na temperaturę"
+        ]
+      }
+    },
+    "humidity": {
+      "Normalna": {
+        "extra_elements": []
+      },
+      "Ekstremalna": {
+        "extra_elements": [
+          "Uszczelnienie IP68",
+          "Żel uszczelniający"
+        ]
+      }
+    }
+  }
+}
